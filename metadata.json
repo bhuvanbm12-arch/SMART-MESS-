@@ -1,0 +1,6 @@
+{
+  "name": "Smart Mess Management System",
+  "description": "A time-based poll, menu selection, and billing system for mess management, powered by Express and SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
